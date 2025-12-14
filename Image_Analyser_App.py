@@ -26,3 +26,10 @@ if st.button("Get Response "):
     response = model.generate_content([prompt,img])
     st.markdown(response.text)
 
+
+
+a = 10
+b =20
+s = a+b
+
+print(s)
